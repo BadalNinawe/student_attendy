@@ -1,0 +1,13 @@
+.scroll-area {
+  overflow-y: auto;
+  flex: 1;
+  padding-right: 10px;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE 10+ */
+}
+
+.scroll-area::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  background: transparent; /* Chrome, Safari, Opera */
+}

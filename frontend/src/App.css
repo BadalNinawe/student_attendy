@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+  font-family: "Saira", sans-serif;
+  font-optical-sizing: auto;
+  font: weight 400px;;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+.hide-scrollbar {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* Internet Explorer 10+ */
+  overflow-y: scroll;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
